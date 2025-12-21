@@ -5,393 +5,295 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Coffee</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <header>
-    <div class="logo">
-      <img src="assets/img/LOGO.png" alt>
+  <header class="header">
+    <div class="header__left">
+      <img class="header__logotip" src="assets/img/LOGO.png" alt>
+      <div class="title__block">
+        <h1>Твой<br><span class="title__block_BG">персональный</span><br> кофе</h1>
+      </div>
     </div>
 
-    <div class="logo">
-      <img src="assets/icons/shopping-cart-3.png" alt>
-    </div>
 
-    <h1>
-      Главная страница
-    </h1>
+    <div class="header__right">
+      <img class="header__baner" src="assets/img/Баннер.png" alt>
 
-    <ul>
-      <li>
-        <a href="#Coffee">Кофе</a>
-      </li>
 
-      <li>
-        <a href="#Package">Пакетированный кофе</a>
-      </li>
+      <nav class="header_navigation">
+        <div class="header__picture">
+          <img src="assets/icons/shopping-cart-3.png" alt>
+        </div>
+        <h2 class="header__first">
+          Главная страница
+        </h2>
 
-      <li>
-        <a href="#Present">Подарочные наборы</a>
-      </li>
+        <ul class="navigation_table_ul">
 
-      <li>
-        <a href="#Filter">Комбинация фильтров</a>
-      </li>
+          <li>
+            <a class="" href="#Coffee">Кофе</a>
+          </li>
 
-      <li>
-        <a href="">Контакты</a>
-      </li>
-    </ul>
+          <li>
+            <a class="header__navigation_Package" href="#Package">Пакетированный кофе</a>
+          </li>
 
-    <p>
-      Твой персональный кофе
-    </p>
+          <li>
+            <a class="header__navigation_Present" href="#Present">Подарочные наборы</a>
+          </li>
 
-    <div class="logo">
-      <img src="assets/img/Баннер.png" alt>
+          <li>
+            <a class="header__navigation_Filter" href="#Filter">Комбинация фильтров</a>
+          </li>
+
+          <li>
+            <a class="header__navigation_contacts" href="">Контакты</a>
+          </li>
+        </ul>
+      </nav>
     </div>
   </header>
 
   <main>
-    <section class="first" id="Coffee">
-      <p>
-        Ваш персонализированный кофе
-      </p>
-
-      <h2>
+    <section class="features" id="Coffee">
+      <h2 class="features__title">
         Кофе основа твоего дня
       </h2>
-
-      <ul>
+      <ul class="features__container">
         <li>
           <div class="logo">
             <img src="assets/icons/ic.png" alt>
           </div>
-          <h3>
-            Происхождение
-          </h3>
-          <p>
-            Кофейные зёрна арабика и робуста соответствуют международным стандартам.
-          </p>
+          <div class="features__text-container">
+            <h3> Происхождение </h3>
+            <p> Кофейные зёрна арабика и робуста соответствуют международным стандартам. </p>
+          </div>
         </li>
 
         <li>
           <div class="logo">
             <img src="assets/icons/IC (1).png" alt>
           </div>
-          <h3>
-            Качество
-          </h3>
-          <p>
-            Каждое кофейное зерно&nbsp;&mdash; это очень концентрированный процесс кофейных мастеров.
-          </p>
+          <div class="features__text-container">
+            <h3> Качество </h3>
+            <p> Каждое кофейное зерно&nbsp;&mdash; это очень концентрированный процесс кофейных мастеров. </p>
+          </div>
         </li>
 
         <li>
           <div class="logo">
             <img src="assets/icons/IC (2).png" alt>
           </div>
-          <h3>
-            Зёрна
-          </h3>
-          <p>
-            70% качества чашки кофе зависит от&nbsp;происхождения и&nbsp;качества зёрен.
-          </p>
+          <div class="features__text-container">
+            <h3> Зёрна </h3>
+            <p> 70% качества чашки кофе зависит от&nbsp;происхождения и&nbsp;качества зёрен. </p>
+          </div>
         </li>
 
         <li>
           <div class="logo">
             <img src="assets/icons/IC (3).png" alt>
           </div>
-          <h3>
-            Дозирование
-          </h3>
-          <p>
-            Кофейные зёрна преобразуются с&nbsp;помощью тщательного и&nbsp;строгого процесса обжарки.
-          </p>
+          <div class="features__text-container">
+            <h3> Дозирование </h3>
+            <p> Кофейные зёрна преобразуются с&nbsp;помощью тщательного и&nbsp;строгого процесса обжарки. </p>
+          </div>
         </li>
       </ul>
 
     </section>
 
-    <section class="second" id="Package">
-      <p>
-        Выбор за&nbsp;вами
-      </p>
+    <section class="tastes" id="Package">
+      <div class="tastes__title">
+        <p> Выбор за&nbsp;вами </p>
+        <h2> Различные вкусы </h2>
+      </div>
 
-      <h2>
-        Различные вкусы
-      </h2>
-
-      <ul>
-        <li>
-          <div class="logo">
+      <ul class="containe__four">
+        <li class="card">
+          <div class="cardnew">
             <img src="assets/img/IMAGE.png" alt>
           </div>
-
-          <p>
-            99.000
-          </p>
-
-          <h3>
-            REVO Morning
-          </h3>
-
-          <p>
-            горькое, сладкое, цветочное.
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="tastes__text-container">
+            <p class="card__price"> 99.000 </p>
+            <h3> REVO Morning </h3>
+            <p class = "card__description"> горькое, сладкое, цветочное. </p>
+            <div>
+              <button class="button"> Купить сейчас </button>
+              <button class="button"> Подробности </button>
+            </div>
+          </div>
         </li>
 
-        <li>
-          <div class="logo">
+        <li class="card">
+          <div class="cardnew">
             <img src="assets/img/image (1).png" alt>
           </div>
-
-          <p>
-            139.000
-          </p>
-
-          <h3>
-            REVO Origin
-          </h3>
-
-          <p>
-            сладкий, менее горький, клубнично-кислый вкус
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="tastes__text-container">
+            <p class="card__price"> 139.000 </p>
+            <h3> REVO Origin </h3>
+            <p class = "card__description"> сладкий, менее горький, клубнично-кислый вкус </p>
+            <div>
+              <button class="button"> Купить сейчас </button>
+              <button class="button"> Подробности </button>
+            </div>
+          </div>
         </li>
 
-        <li>
-          <div class="logo">
+        <li class="card">
+          <div class="cardnew">
             <img src="assets/img/image (2).png" alt>
           </div>
-
-          <p>
-            85.000
-          </p>
-
-          <h3>
-            REVO Everyday
-          </h3>
-
-          <p>
-            Насыщенный, горький, традиционный.
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="tastes__text-container">
+            <p class="card__price"> 85.000 </p>
+            <h3> REVO Everyday </h3>
+            <p class = "card__description"> Насыщенный, горький, традиционный. </p>
+            <div>
+              <button class="button"> Купить сейчас </button>
+              <button class="button"> Подробности </button>
+            </div>
+          </div>
         </li>
 
-        <li>
-          <div class="logo">
+        <li class="card">
+          <div class="cardnew">
             <img src="assets/img/image (3).png" alt>
           </div>
-
-          <p>
-            75.000
-          </p>
-
-          <h3>
-            REVO Bold
-          </h3>
-
-          <p>
-            Сбалансированный, горький, шоколадный.
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="tastes__text-container">
+            <p class="card__price"> 75.000 </p>
+            <h3> REVO Bold </h3>
+              <p class = "card__description"> Сбалансированный, горький, шоколадный. </p>
+              <div>
+                <button class="button"> Купить сейчас </button>
+                <button class="button"> Подробности </button>
+              </div>
+          </div>
         </li>
       </ul>
     </section>
 
-    <section class="fhird" id="Present">
-      <p>
-        Лучший подарок для лучшей подруги
-      </p>
-
-      <h2>
-        Подарочный набор
-      </h2>
-
-      <ul>
-        <il>
-          <div class="logo">
-            <img src="assets/img/pr-0018-r.png" alt>
+    <section class="tastes" id="Present">
+      <div class="tastes__title">
+        <p> Лучший подарок для лучшей подруги </p>
+        <h2> Подарочный набор </h2>
+      </div>
+      <div class="giftset">
+        <div class="giftset__card">
+          <img class="giftset__image" src="assets/img/pr-0018-r.png">
+          <div class="giftset__content">
+            <div>
+              <p class="giftset__price">285.000&nbsp;$</p>
+              <p class="giftset__name">Набор подарков &laquo;Вьетнамский фильтрованный кофе&raquo;</p>
+              <p class="giftset__desc">Отличный подарок ценителям кофе. Кофейные зерна тщательно
+                отбираются и&nbsp;обжариваются компанией Revo технологии и&nbsp;секреты, полученные
+                от&nbsp;известных ремесленников, а&nbsp;также любовь и&nbsp;страсть рабочих
+                кофе&hellip; создайте чашки чистого кофе специально для вас.</p>
+              <ul class="giftset__meta">
+                <li>
+                  <img class="giftset__icon" src="assets/icons/IC_coffee.png">
+                  <div>
+                    <p class="giftset__meta-title">Тип семян</p>
+                    <p class="giftset__meta-value">Тонкая смесь робусты</p>
+                  </div>
+                </li>
+                <li>
+                  <img class="giftset__icon" src="assets/icons/IC_Mountain.png">
+                  <div>
+                    <p class="giftset__meta-title">Возвышение</p>
+                    <p class="giftset__meta-value">
+                      <nobr>700-800</nobr>&nbsp;м
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="giftset__buttons">
+              <button class="giftset__buy">Купить сейчас</button>
+              <button class="giftset__buy">Детали</button>
+            </div>
           </div>
-          <p>
-            285.000
-          </p>
-
-          <h2>
-            Подарочный набор &laquo;Вьетнамский фильтр-кофе&raquo;
-          </h2>
-          <p>
-            Отличный подарок для любителей кофе. Кофейные зёрна тщательно отбираются и&nbsp;обжариваются компанией Revo
-            технологии и&nbsp;ноу-хау, чтобы учиться у&nbsp;известных мастеров, а&nbsp;также любовь и&nbsp;страсть
-            к&nbsp;создателям кофе...
-            Создайте чистые чашки кофе специально для себя.
-          </p>
-
-          <div class="logo">
-            <img src="assets/icons/IC_coffee.png" alt>
-          </div>
-
-          <p>
-            Тип зёрен
-            Тонкая смесь робусты
-          </p>
-
-          <div class="logo">
-            <img src="assets/icons/IC_Mountain.png" alt>
-          </div>
-          <p>
-            Высота
-            700-800 м
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <ul class="giftset__steps">
+            <li class="active">
+              <button class="giftset__buy"> 1 </button>
+            </li>
+            <li>
+              <button class="giftset__buy"> 2 </button>
+            </li>
+            <li>
+              <button class="giftset__buy"> 3 </button>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section class="fourth" id="Filter">
-      <p>
-        Ваш персонализированный кофе
-      </p>
+    <section class="tastes" id="Filter">
+      <div class="tastes__title">
+        <p> Ваш персонализированный кофе </p>
+        <h2> Комбинация фильтров </h2>
+      </div>
 
-      <h2>
-        Комбинация фильтров
-      </h2>
-
-      <ul>
-        <li>
-          <div class="logo">
+      <ul class="filter__card">
+        <li class="filter__item">
+          <div>
             <img src="assets/img/image (6).png" alt>
           </div>
-
-          <S>
-            155.000
-          </S>
-
-          <p>
-            147.000
-          </p>
-
-          <h3>
-            Combo Revo Dam Da
-          </h3>
-
-          <p>
-            Содержание кофеина в&nbsp;Revo Dam Da&nbsp;достаточно сильное, чтобы не&nbsp;дать вам уснуть на&nbsp;работе...
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="combo__text-container">
+            <div class="filter__card__price">
+              <S class="discount"> 155.000 </S>
+              <p> 147.000 </p>
+            </div>
+              <h3> Combo Revo Dam Da </h3>
+              <p class="combo__card__description"> Содержание кофеина в&nbsp;Revo Dam Da&nbsp;достаточно сильное, чтобы
+              не&nbsp;дать вам уснуть
+              на&nbsp;работе... </p>
+            <button class="button"> Купить сейчас </button>
+            <button class="button"> Подробности </button>
+          </div>
         </li>
 
-        <li>
-          <div class="logo">
+        <li class="filter__item">
+          <div>
             <img src="assets/img/image (7).png" alt>
           </div>
-
-          <S>
-            165.000
-          </S>
-
-          <p>
-            156.000
-          </p>
-
-          <h3>
-            Combo Revo Everyday
-          </h3>
-
-          <p>
-            Revo Everyday&nbsp;&mdash; это сочетание горечи семян робусты и&nbsp;аромата...
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="combo__text-container">
+            <div class="filter__card__price">
+              <S class="discount"> 165.000 </S>
+              <p> 156.000 </p>
+            </div>
+              <h3> Combo Revo Everyday </h3>
+              <p class="combo__card__description"> Revo Everyday&nbsp;&mdash; это сочетание горечи семян робусты
+              и&nbsp;аромата... </p>
+            <button class="button"> Купить сейчас </button>
+            <button class="button"> Подробности </button>
+          </div>
         </li>
 
-        <li>
-          <div class="logo">
+        <li class="filter__item">
+          <div>
             <img src="assets/img/image (8).png" alt>
           </div>
-
-          <S>
-            260.000
-          </S>
-
-          <p>
-            275.000
-          </p>
-
-          <h3>
-            Combo Revo Honey
-          </h3>
-
-          <p>
-            Мёд&nbsp;&mdash; в&nbsp;названии Revo Honey происходит от&nbsp;метода переработки семян арабики...
-          </p>
-
-          <button>
-            Купить сейчас
-          </button>
-
-          <button>
-            Подробности
-          </button>
+          <div class="combo__text-container">
+            <div class="filter__card__price">
+              <S class="discount"> 260.000 </S>
+              <p> 275.000 </p>
+            </div>
+              <h3> Combo Revo Honey </h3>
+              <p class="combo__card__description"> Мёд&nbsp;&mdash; в&nbsp;названии Revo Honey происходит от&nbsp;метода
+              переработки семян арабики... </p>
+            <button class="button"> Купить сейчас </button>
+            <button class="button"> Подробности </button>
+          </div>
         </li>
+      </ul>
     </section>
   </main>
 
-  <footer>
-
-  </footer>
-  <p>
-    &copy;&nbsp;Revo Coffee Вьетнам&nbsp;&mdash; 2018
-  </p>
+<footer>
+        <p class="footer">&copy; Revo Coffee Vietnam&nbsp;&mdash; 2025</p>
+    </footer>
 </body>
 
 </html>
